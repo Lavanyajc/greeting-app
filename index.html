@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A modern greeting web app with fun animations." />
+  <title>Greeting App ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Animation canvas layer -->
+  <canvas id="animationCanvas"></canvas>
+
+  <!-- Floating orbs background -->
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <!-- Main card -->
+  <main class="container" role="main">
+    <div class="card" id="mainCard">
+      <div class="card-glow"></div>
+
+      <div class="header">
+        <div class="emoji-badge">👋</div>
+        <h1>Welcome!</h1>
+        <p class="subtitle">Let us greet you in style</p>
+      </div>
+
+      <div class="form-group">
+        <label for="nameInput" class="label">Enter Your Name</label>
+        <div class="input-wrapper">
+          <span class="input-icon">✦</span>
+          <input
+            type="text"
+            id="nameInput"
+            class="input"
+            placeholder="Type your name here"
+            autocomplete="off"
+            maxlength="40"
+          />
+        </div>
+      </div>
+
+      <button id="greetBtn" class="btn" type="button">
+        <span class="btn-text">Greet</span>
+        <span class="btn-shine"></span>
+      </button>
+
+      <div id="greetingOutput" class="greeting-output" aria-live="polite"></div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
